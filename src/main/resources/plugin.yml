@@ -1,0 +1,14 @@
+name: AdminBuild
+version: '6.0'
+main: admin.build.AdminBuild
+api-version: '26.3'
+commands:
+  admin:
+    usage: /admin
+    permission: adminbuild.admin
+  build:
+    usage: /build [name style | url <link> | schem <file> | list | speed <1-200> | stop | undo | protect]
+    permission: adminbuild.admin
+permissions:
+  adminbuild.admin:
+    default: op
